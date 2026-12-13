@@ -2,10 +2,23 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Look up English, Japanese, Chinese and Korean words while reading a PDF, even offline."><title>PDF Dictionary · Offline Word Lookup</title>
 <style>
 *{box-sizing:border-box}html{background:#f8f8f2;color:#102540;font:17px/1.6 system-ui,sans-serif}body{margin:0}header,main,footer{max-width:1040px;margin:auto;padding:0 clamp(20px,5vw,64px)}header,footer{display:flex;justify-content:space-between;gap:16px;align-items:center}header{padding-block:20px;border-bottom:1px solid #c8d2ca}a{color:#245848;text-underline-offset:.22em}.wordmark{font:700 21px Georgia,serif}.hero{display:block;width:100%;height:auto;margin:34px 0;border-radius:10px}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(34px,5.8vw,61px);max-width:19ch;margin:28px 0 16px}h2{font-size:32px;margin:0 0 14px}p{max-width:66ch;margin:0 0 20px}.guide{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,64px);margin:44px 0 22px}.screen{display:block;width:100%;height:auto;border:1px solid #bac8be;border-radius:9px}figure{margin:24px 0 40px}figcaption{margin-top:9px;color:#455b56;font-size:.91rem}footer{border-top:1px solid #c8d2ca;padding-block:20px}a:focus-visible{outline:3px solid #a87125;outline-offset:4px}@media(max-width:630px){.guide{grid-template-columns:1fr}.hero{margin:20px 0}header,footer{flex-wrap:wrap}}
-footer{display:grid;grid-template-columns:1fr auto 1fr}footer a{justify-self:end}.copyright{color:#495a52;font-size:.85rem;text-align:center}.examples{margin:2.3rem 0}.examples fieldset{display:flex;flex-wrap:wrap;gap:.5rem;border:0;padding:0;margin:1rem 0}.examples legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.examples label{cursor:pointer;padding:.25rem .8rem;border:1px solid #a9bbb2;border-radius:1rem}.examples label:has(:checked){background:#245848;color:white}.examples label:focus-within{outline:2px solid #a87125}.examples input{position:absolute;opacity:0;width:1px;height:1px}.examples figure{margin:0}.examples figcaption{margin-top:8px}@media(max-width:560px){footer{grid-template-columns:1fr auto}footer .copyright{grid-column:1/-1;grid-row:2}}</style></head><body><header><strong class="wordmark">PDF Dictionary</strong><a href="privacy-policy.html">Privacy policy</a></header>
+footer{display:grid;grid-template-columns:1fr auto 1fr}footer a{justify-self:end}.copyright{color:#495a52;font-size:.85rem;text-align:center}.examples{margin:2.3rem 0}.examples fieldset{display:flex;flex-wrap:wrap;gap:.5rem;border:0;padding:0;margin:1rem 0}.examples legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.examples label{cursor:pointer;padding:.25rem .8rem;border:1px solid #a9bbb2;border-radius:1rem}.examples label:has(:checked){background:#245848;color:white}.examples label:focus-within{outline:2px solid #a87125}.examples input{position:absolute;opacity:0;width:1px;height:1px}.examples figure{margin:0}.examples figcaption{margin-top:8px}@media(max-width:560px){footer{grid-template-columns:1fr auto}footer .copyright{grid-column:1/-1;grid-row:2}}
+.store-link{display:inline-block;background:#205742;color:white;text-decoration:none;font-weight:600;padding:.72em 1.15em;border-radius:8px}
+.store-link:hover{background:#123b30}
+.next-link{display:inline-block;margin:.75rem 1rem}
+#next{margin:3rem 0;padding:clamp(1rem,4vw,2.2rem);background:#eaf1eb;border-radius:14px}
+#next h2{margin:.4rem 0}
+#next small{font-weight:700;color:#315d4a;letter-spacing:.09em}
+#next dl{display:grid;grid-template-columns:1fr 2.6fr;margin:1.4rem 0 0}
+#next dt,#next dd{margin:0;padding:.9rem 0;border-top:1px solid #bccfc2}
+#next dt{font-weight:650;padding-right:1rem}
+@media(max-width:600px){#next dl{display:block}#next dd{border:0;padding-top:0}#next dt{padding-bottom:.25rem}}
+</style></head><body><header><strong class="wordmark">PDF Dictionary</strong><a href="privacy-policy.html">Privacy policy</a></header>
 <main><picture><source media="(max-width:550px)" srcset="assets/promo-small.png"><img class="hero" src="assets/promo-marquee.png" width="1400" height="560" alt="PDF Dictionary — Offline Word Lookup"></picture>
 <h1>Look up a word right where you read it.</h1>
 <p>Open a PDF in the dictionary viewer and hover over a word or double-click it. Its definition appears beside the text. Read in English, Japanese, Chinese, or Korean, with English meanings from the dictionaries included in the extension.</p>
+<a class="store-link" href="https://chromewebstore.google.com/detail/ioemfhceeapoahfflkdonekfpkhdmgli">View in Chrome Web Store ↗</a>
+<a class="next-link" href="#next">What's Next</a>
 <section class="examples"><h2>One PDF, four dictionaries</h2>
 <fieldset><legend>Choose a lookup example</legend>
 <label><input type="radio" name="sample" value="english" checked>English</label>
@@ -27,4 +40,18 @@ document.querySelector('.examples fieldset').addEventListener('change', event =>
 </script><div class="guide"><section><h2>Reading a scan?</h2><p>Choose the document language and select <strong>Recognize text</strong>. Recognition runs on your device, with models for English, Japanese, Korean, and simplified and traditional Chinese.</p></section>
 <section><h2>Hear the word</h2><p>Use an installed local voice for pronunciation. In Settings you can turn automatic speech on or off, choose your dictionaries, or switch viewers.</p></section></div>
 <figure><a href="assets/05-settings.png"><img class="screen" src="assets/05-settings.png" width="1280" height="800" alt="The reader’s Settings menu with controls for viewer choice, hover lookup, pronunciation and dictionary languages"></a><figcaption>Reader settings. Select the image to see the controls at full size.</figcaption></figure>
+<section id="next" aria-labelledby="next-title">
+<small>PREVIEW 3.2.0</small>
+<h2 id="next-title">What's Next</h2>
+<p>These features are working in our private previews for Chrome and Windows. They are separate from the approved Chrome Web Store version.</p>
+<dl>
+<dt>Document Library</dt><dd>Save local copies, search by filename and reopen your books. Remove a library copy without changing your original.</dd>
+<dt>More reading formats</dt><dd>Look up words in DRM-free EPUB books, Markdown, TXT, CSV, TSV and log files. These open in a text view. Annotation tools stay in the PDF reader.</dd>
+<dt>Japanese verbs</dt><dd>Look up common polite forms even when the dictionary lists the base verb. For example, 食べました can take you to 食べる.</dd>
+<dt>Bookmarks and history</dt><dd>Bookmark a page, add a short description and jump back to it. The Windows preview also lists recently opened PDFs and their last pages.</dd>
+<dt>Notes beside the PDF</dt><dd>Browse highlights, typed text, comments, bookmarks and recordings in one filterable sidebar. Select an entry to return to its page. Reopen the same PDF to revisit your saved notes.</dd>
+<dt>Linked comments</dt><dd>Edit a highlight’s comment from the page or sidebar. Click away to close an unchanged comment. If you made changes, choose Save or Cancel.</dd>
+<dt>Voice notes</dt><dd>Place a microphone beside a passage, record, stop, play back or delete the recording. Move the pin and add a description of up to 50 words. Hover for a preview or expand it three lines at a time in Notes.</dd>
+<dt>PDF editing</dt><dd>Reselect a placed signature with the pointer and keep track of color-coded highlights and text annotations.</dd>
+</dl></section>
 </main><footer><strong class="wordmark">PDF Dictionary</strong><span class="copyright">© 2026 WAI MYO MAUNG</span><a href="privacy-policy.html">Privacy policy</a></footer></body></html>
